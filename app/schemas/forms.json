@@ -1,0 +1,47 @@
+{
+  "get_started": {
+    "type": "object",
+    "properties": {
+      "first_name": {
+        "type": "string",
+        "minLength": 1,
+        "messages": {
+          "type": "2000",
+          "minLength": "first_name field required"
+        }
+      },
+      "last_name": {
+        "type": "string",
+        "minLength": 1,
+        "messages": {
+          "type": "2000",
+          "minLength": "last_name field required"
+        }
+      },
+      "phone": {
+        "type": "string",
+        "minLength": 1,
+        "messages": {
+          "type": "2000",
+          "minLength": "phone field required"
+        }
+      },
+      "email": {
+        "type": "string",
+        "format": "email",
+        "pattern": "^[A-Za-z0-9\\._\\-]+@[A-Za-z0-9\\.-]+\\.[A-Za-z]{2,6}$",
+        "messages": {
+          "type": "Please enter a text value.",
+          "pattern": "You entered your e-mail address in the wrong format.",
+          "format": "You entered your e-mail address in the wrong format."
+        }
+      }
+    },
+    "required": [
+      "first_name",
+      "last_name",
+      "phone",
+      "email"
+    ]
+  }
+}
